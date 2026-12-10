@@ -7,9 +7,6 @@ Multi-Tier Academic Programs, Interactive Impact Statistics, Core Values and Adv
 ![Eduvia - School Website Template](./assets/eduvia-preview-thumbnail-3.png)
 ![Eduvia - School Website Template](./assets/eduvia-preview-thumbnail-4.png)
 ![Eduvia - School Website Template](./assets/eduvia-preview-thumbnail-5.png)
-![Eduvia - School Website Template](./assets/eduvia-preview-thumbnail-6.png)
-![Eduvia - School Website Template](./assets/eduvia-preview-thumbnail-7.png)
-![Eduvia - School Website Template](./assets/eduvia-preview-thumbnail-8.png)
 
 **Live Demo:**
 [https://eduvia.prebuiltui.com](https://eduvia.prebuiltui.com?utm_source=github&utm_medium=readme)
